@@ -1,0 +1,19 @@
+{
+  "nav": { "product": "Produkt", "pricing": "Preise", "docs": "Dokumentation", "signIn": "Anmelden", "startFree": "Kostenlos starten" },
+  "hero": {
+    "badge": "Neu: Team-Arbeitsbereiche",
+    "title": "Schneller ausliefern mit einem gemeinsamen Arbeitsbereich",
+    "subtitle": "Planen, erstellen und überprüfen Sie gemeinsam. Northwind hält jedes Projekt, jede Datei und jede Unterhaltung an einem Ort.",
+    "cta": "Loslegen",
+    "secondary": "Demo ansehen"
+  },
+  "stats": { "teams": "Teams", "uptime": "Betriebszeit", "support": "Support" },
+  "plans": {
+    "title": "Einfache Preise",
+    "free": { "name": "Kostenlos", "price": "$0", "desc": "Für Einzelpersonen", "button": "Tarif auswählen" },
+    "pro": { "name": "Pro", "price": "$12", "desc": "Für wachsende Teams", "button": "Jetzt upgraden" },
+    "business": { "name": "Business", "price": "$29", "desc": "Für ganze Unternehmen", "button": "Vertrieb kontaktieren" }
+  },
+  "form": { "email": "Work email", "subscribe": "Updates abonnieren", "save": "Änderungen speichern", "cancel": "Abbrechen" },
+  "footer": { "rights": "Alle Rechte vorbehalten.", "privacy": "Datenschutzerklärung", "terms": "Nutzungsbedingungen" }
+}
