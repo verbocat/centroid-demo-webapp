@@ -1,8 +1,8 @@
 {
-  "nav": { "product": "製品", "pricing": "料金", "docs": "ドキュメント", "signIn": "サインイン", "startFree": "無料で始める" },
+  "nav": { "product": "製品", "pricing": "料金", "docs": "ドキュメント", "signIn": "サインイン", "startFree": "無料" },
   "hero": {
-    "badge": "新機能: チームワークスペース",
-    "title": "Ship faster with one shared workspace",
+    "badge": "新: チーム場",
+    "title": "共有スペースで迅速に出荷",
     "subtitle": "Plan, build and review together. Northwind keeps every project, file and conversation in one place.",
     "cta": "始める",
     "secondary": "デモを見る"
@@ -11,8 +11,8 @@
   "plans": {
     "title": "シンプルな料金プラン",
     "free": { "name": "無料", "price": "$0", "desc": "個人向け", "button": "プランを選択" },
-    "pro": { "name": "Proプラン", "price": "$12", "desc": "成長中のチーム向け", "button": "今すぐアップグレード" },
-    "business": { "name": "ビジネス", "price": "$29", "desc": "企業全体向け", "button": "営業にお問い合わせ" }
+    "pro": { "name": "Proプラン", "price": "$12", "desc": "成長中のチーム向け", "button": "即時更新" },
+    "business": { "name": "ビジネス", "price": "$29", "desc": "企業全体向け", "button": "営業に連絡" }
   },
   "form": { "email": "Work email", "subscribe": "更新情報を購読", "save": "変更を保存", "cancel": "キャンセル" },
   "footer": { "rights": "All rights reserved.", "privacy": "プライバシーポリシー", "terms": "利用規約" }
