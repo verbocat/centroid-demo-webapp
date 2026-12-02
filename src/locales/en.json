@@ -1,0 +1,19 @@
+{
+  "nav": { "product": "Product", "pricing": "Pricing", "docs": "Docs", "signIn": "Sign in", "startFree": "Start free" },
+  "hero": {
+    "badge": "New: Team workspaces",
+    "title": "Ship faster with one shared workspace",
+    "subtitle": "Plan, build and review together. Northwind keeps every project, file and conversation in one place.",
+    "cta": "Get started",
+    "secondary": "Watch demo"
+  },
+  "stats": { "teams": "Teams", "uptime": "Uptime", "support": "Support" },
+  "plans": {
+    "title": "Simple pricing",
+    "free": { "name": "Free", "price": "$0", "desc": "For individuals", "button": "Choose plan" },
+    "pro": { "name": "Pro", "price": "$12", "desc": "For growing teams", "button": "Upgrade now" },
+    "business": { "name": "Business", "price": "$29", "desc": "For whole companies", "button": "Contact sales" }
+  },
+  "form": { "email": "Work email", "subscribe": "Subscribe to updates", "save": "Save changes", "cancel": "Cancel" },
+  "footer": { "rights": "All rights reserved.", "privacy": "Privacy policy", "terms": "Terms of service" }
+}
