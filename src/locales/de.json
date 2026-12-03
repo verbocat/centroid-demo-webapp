@@ -1,9 +1,9 @@
 {
-  "nav": { "product": "Produkt", "pricing": "Preise", "docs": "Dokumentation", "signIn": "Anmelden", "startFree": "Kostenlos starten" },
+  "nav": { "product": "Produkt", "pricing": "Preise", "docs": "Dokumentation", "signIn": "Anmelden", "startFree": "Kostenlos" },
   "hero": {
-    "badge": "Neu: Team-Arbeitsbereiche",
+    "badge": "Neu: Teamräume",
     "title": "Schneller ausliefern mit einem gemeinsamen Arbeitsbereich",
-    "subtitle": "Planen, erstellen und überprüfen Sie gemeinsam. Northwind hält jedes Projekt, jede Datei und jede Unterhaltung an einem Ort.",
+    "subtitle": "Zusammen planen, bauen und prüfen. Northwind hält alles an einem Ort.",
     "cta": "Loslegen",
     "secondary": "Demo ansehen"
   },
@@ -12,8 +12,8 @@
     "title": "Einfache Preise",
     "free": { "name": "Kostenlos", "price": "$0", "desc": "Für Einzelpersonen", "button": "Tarif auswählen" },
     "pro": { "name": "Pro", "price": "$12", "desc": "Für wachsende Teams", "button": "Jetzt upgraden" },
-    "business": { "name": "Business", "price": "$29", "desc": "Für ganze Unternehmen", "button": "Vertrieb kontaktieren" }
+    "business": { "name": "Business", "price": "$29", "desc": "Für ganze Unternehmen", "button": "Sales fragen" }
   },
-  "form": { "email": "Arbeits-E-Mail", "subscribe": "Updates abonnieren", "save": "Änderungen speichern", "cancel": "Abbrechen" },
+  "form": { "email": "Arbeits-E-Mail", "subscribe": "Updates abonnieren", "save": "Sichern", "cancel": "Abbrechen" },
   "footer": { "rights": "Alle Rechte vorbehalten.", "privacy": "Datenschutzerklärung", "terms": "Nutzungsbedingungen" }
 }
