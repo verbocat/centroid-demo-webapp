@@ -1,0 +1,19 @@
+{
+  "nav": { "product": "製品", "pricing": "料金", "docs": "ドキュメント", "signIn": "サインイン", "startFree": "無料で始める" },
+  "hero": {
+    "badge": "新機能: チームワークスペース",
+    "title": "1つの共有ワークスペースでより迅速に出荷",
+    "subtitle": "計画、作成、レビューを一緒に行えます。Northwindはすべてのプロジェクト、ファイル、会話を1箇所に集約します。",
+    "cta": "始める",
+    "secondary": "デモを見る"
+  },
+  "stats": { "teams": "チーム", "uptime": "稼働率", "support": "サポート" },
+  "plans": {
+    "title": "シンプルな料金プラン",
+    "free": { "name": "無料", "price": "$0", "desc": "個人向け", "button": "プランを選択" },
+    "pro": { "name": "プロ", "price": "$12", "desc": "成長中のチーム向け", "button": "今すぐアップグレード" },
+    "business": { "name": "ビジネス", "price": "$29", "desc": "企業全体向け", "button": "営業にお問い合わせ" }
+  },
+  "form": { "email": "勤務先メールアドレス", "subscribe": "更新情報を購読", "save": "変更を保存", "cancel": "キャンセル" },
+  "footer": { "rights": "無断転載を禁じます。", "privacy": "プライバシーポリシー", "terms": "利用規約" }
+}
